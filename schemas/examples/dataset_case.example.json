@@ -1,0 +1,26 @@
+{
+  "case_id": "CASE_000001",
+  "panel_height": "3.2m",
+  "needle_pitch_cm": 36,
+  "has_hem": true,
+  "views": [
+    {
+      "view_id": "view_panorama_01",
+      "role": "PANORAMA",
+      "filename": "panorama_01.jpg"
+    },
+    {
+      "view_id": "view_core_01",
+      "role": "CORE_DETAIL",
+      "filename": "core_01.jpg"
+    },
+    {
+      "view_id": "view_hem_01",
+      "role": "HEM_DETAIL",
+      "filename": "hem_01.jpg"
+    }
+  ],
+  "linked_dst_path": "",
+  "notes": "Placeholder bootstrap case. Replace images with real photos.",
+  "version": 1
+}

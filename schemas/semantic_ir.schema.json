@@ -4,6 +4,41 @@
   "title": "SemanticIR",
   "description": "Embroidery Semantic IR 契约",
   "type": "object",
-  "properties": { "version": { "type": "string" } },
+
+  "required": [
+    "case_id",
+    "object_groups",
+    "version"
+  ],
+
+  "properties": {
+
+    "case_id": {
+      "type": "string"
+    },
+
+    "object_groups": {
+      "type": "array",
+      "items": { "type": "object" }
+    },
+
+    "routing_hints": {
+      "type": "array"
+    },
+
+    "global_policies": {
+      "type": "object"
+    },
+
+    "provenance": {
+      "type": "object"
+    },
+
+    "version": {
+      "type": "integer"
+    }
+
+  },
+
   "additionalProperties": true
 }

@@ -1,0 +1,19 @@
+{
+  "case_id": "CASE_000001",
+  "status": "USER_REVIEW",
+  "blocking_reasons": [],
+  "confidence_summary": {
+    "overall": 0.8
+  },
+  "required_actions": [
+    "人工确认当前结果"
+  ],
+  "assigned_to": "",
+  "history": [
+    {
+      "event": "review_initialized",
+      "status": "USER_REVIEW"
+    }
+  ],
+  "version": 1
+}

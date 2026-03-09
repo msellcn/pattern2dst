@@ -1,0 +1,107 @@
+{
+  "case_id": "CASE_000001",
+  "panel_spec": {
+    "panel_height": "3.2m",
+    "needle_pitch_cm": 36,
+    "candidate_repeat_widths": [
+      "P_DIV_3",
+      "P_DIV_2",
+      "P",
+      "P_X2",
+      "P_X3"
+    ]
+  },
+  "repeat_hypotheses": [
+    {
+      "width_type": "P",
+      "score_total": 0.5,
+      "score_breakdown": {
+        "stub": 0.5
+      },
+      "supporting_views": [
+        "view_panorama_01"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "region_id": "region_body_001",
+      "region_type": "BODY",
+      "boundary": {
+        "type": "bbox",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ]
+      },
+      "confidence": 0.5
+    }
+  ],
+  "fragments": [
+    {
+      "fragment_id": "frag_001",
+      "source_view_ids": [
+        "view_panorama_01"
+      ],
+      "contour": [
+        [
+          0.1,
+          0.1
+        ],
+        [
+          0.2,
+          0.2
+        ]
+      ],
+      "feature_summary": {
+        "stub": true
+      },
+      "confidence": 0.5
+    }
+  ],
+  "instances": [
+    {
+      "instance_id": "inst_001",
+      "member_fragment_ids": [
+        "frag_001"
+      ],
+      "transform_to_canonical": {
+        "type": "identity",
+        "params": {}
+      },
+      "confidence": 0.5
+    }
+  ],
+  "canonical_panel": {
+    "panel_bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "panel_boundary": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "anchor_points": [],
+    "motif_groups": []
+  },
+  "uncertainty_map": [],
+  "review_flags": [],
+  "provenance": {
+    "source": "stub"
+  },
+  "version": 1
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "CASE_000001",
+  "images": [
+    {
+      "view_id": "view_panorama_01",
+      "image_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\panorama_01.jpg",
+      "alpha_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\panorama_01.alpha.jpg",
+      "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\panorama_01.fg.jpg"
+    },
+    {
+      "view_id": "view_core_01",
+      "image_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\core_01.jpg",
+      "alpha_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\core_01.alpha.jpg",
+      "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\core_01.fg.jpg"
+    },
+    {
+      "view_id": "view_hem_01",
+      "image_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\hem_01.jpg",
+      "alpha_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_01.alpha.jpg",
+      "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_01.fg.jpg"
+    }
+  ],
+  "version": 1
+}

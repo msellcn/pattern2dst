@@ -2,8 +2,47 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "evidence_pack",
   "title": "EvidencePack",
-  "description": "证据包结构契约",
+  "description": "Evidence Pack 契约",
   "type": "object",
-  "properties": {},
+
+  "required": [
+    "case_id",
+    "input_params",
+    "views",
+    "preprocessing_summary",
+    "issues",
+    "version"
+  ],
+
+  "properties": {
+
+    "case_id": {
+      "type": "string"
+    },
+
+    "input_params": {
+      "type": "object"
+    },
+
+    "views": {
+      "type": "array",
+      "items": { "type": "object" }
+    },
+
+    "preprocessing_summary": {
+      "type": "object"
+    },
+
+    "issues": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+
+    "version": {
+      "type": "integer"
+    }
+
+  },
+
   "additionalProperties": true
 }

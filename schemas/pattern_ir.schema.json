@@ -4,6 +4,69 @@
   "title": "PatternIR",
   "description": "Pattern IR 契约",
   "type": "object",
-  "properties": { "version": { "type": "string" } },
+
+  "required": [
+    "case_id",
+    "panel_spec",
+    "repeat_hypotheses",
+    "regions",
+    "fragments",
+    "instances",
+    "canonical_panel",
+    "version"
+  ],
+
+  "properties": {
+
+    "case_id": {
+      "type": "string"
+    },
+
+    "panel_spec": {
+      "type": "object"
+    },
+
+    "repeat_hypotheses": {
+      "type": "array",
+      "items": { "type": "object" }
+    },
+
+    "regions": {
+      "type": "array",
+      "items": { "type": "object" }
+    },
+
+    "fragments": {
+      "type": "array",
+      "items": { "type": "object" }
+    },
+
+    "instances": {
+      "type": "array",
+      "items": { "type": "object" }
+    },
+
+    "canonical_panel": {
+      "type": "object"
+    },
+
+    "uncertainty_map": {
+      "type": "array"
+    },
+
+    "review_flags": {
+      "type": "array"
+    },
+
+    "provenance": {
+      "type": "object"
+    },
+
+    "version": {
+      "type": "integer"
+    }
+
+  },
+
   "additionalProperties": true
 }

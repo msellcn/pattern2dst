@@ -1,0 +1,21 @@
+{
+  "profile_id": "default.machine_profile",
+  "machine_brand": "unknown",
+  "machine_model": "unknown",
+  "needle_pitch_cm": 36,
+  "default_density": 0.4,
+  "default_underlay_rules": {
+    "type": "none"
+  },
+  "jump_trim_rules": {
+    "type": "default"
+  },
+  "tie_in_out_rules": {
+    "type": "default"
+  },
+  "max_stitch_constraints": {
+    "max_stitch_length_mm": 12.0
+  },
+  "notes": "Default bootstrap profile.",
+  "version": 1
+}

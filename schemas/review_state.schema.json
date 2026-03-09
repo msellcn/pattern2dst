@@ -2,8 +2,56 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "review_state",
   "title": "ReviewState",
-  "description": "审核状态契约",
+  "description": "Review State 契约",
   "type": "object",
-  "properties": {},
+
+  "required": [
+    "case_id",
+    "status",
+    "blocking_reasons",
+    "required_actions",
+    "history",
+    "version"
+  ],
+
+  "properties": {
+
+    "case_id": {
+      "type": "string"
+    },
+
+    "status": {
+      "type": "string"
+    },
+
+    "blocking_reasons": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+
+    "confidence_summary": {
+      "type": "object"
+    },
+
+    "required_actions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+
+    "assigned_to": {
+      "type": "string"
+    },
+
+    "history": {
+      "type": "array",
+      "items": { "type": "object" }
+    },
+
+    "version": {
+      "type": "integer"
+    }
+
+  },
+
   "additionalProperties": true
 }

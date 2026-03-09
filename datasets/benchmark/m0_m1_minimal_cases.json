@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {
+      "case_id": "CASE_000001",
+      "difficulty": "simple",
+      "has_hem": true,
+      "expected_input_completeness": "complete",
+      "notes": "Bootstrap placeholder benchmark case."
+    }
+  ],
+  "version": 1
+}
