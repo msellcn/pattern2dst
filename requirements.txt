@@ -1,0 +1,26 @@
+# pattern2dst 核心依赖
+numpy>=1.24.0
+scipy>=1.10.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+pyyaml>=6.0
+click>=8.1.0
+
+# 开发依赖
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.0.0
+flake8>=6.0.0
+
+# 可选依赖（用于调试可视化）
+matplotlib>=3.7.0
+
+# BRIA-RMBG-2.0 背景移除依赖
+huggingface-hub>=0.20.0
+
+# PyTorch 版本（备用，兼容性问题）
+# torch>=2.0.0
+# torchvision>=0.15.0
+# kornia>=0.7.0
+# transformers>=4.30.0
+# timm>=0.9.0

@@ -1,0 +1,24 @@
+# 环境与构建
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 数据与产物（按需放开）
+# datasets/raw/*
+# datasets/processed/*
+# evaluations/output/
+
+#  IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统
+.DS_Store
+Thumbs.db

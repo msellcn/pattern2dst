@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pattern_ir",
+  "title": "PatternIR",
+  "description": "Pattern IR 契约",
+  "type": "object",
+  "properties": { "version": { "type": "string" } },
+  "additionalProperties": true
+}

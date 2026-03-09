@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "machine_profile",
+  "title": "MachineProfile",
+  "description": "机型 profile 契约",
+  "type": "object",
+  "properties": {},
+  "additionalProperties": true
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "review_state",
+  "title": "ReviewState",
+  "description": "审核状态契约",
+  "type": "object",
+  "properties": {},
+  "additionalProperties": true
+}

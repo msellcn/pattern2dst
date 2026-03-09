@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "evidence_pack",
+  "title": "EvidencePack",
+  "description": "证据包结构契约",
+  "type": "object",
+  "properties": {},
+  "additionalProperties": true
+}

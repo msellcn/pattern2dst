@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dataset_case",
+  "title": "DatasetCase",
+  "description": "数据集 case 元数据契约",
+  "type": "object",
+  "properties": {},
+  "additionalProperties": true
+}

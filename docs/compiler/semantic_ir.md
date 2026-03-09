@@ -1,0 +1,3 @@
+# 语义 IR
+
+（RUN、SATIN、FILL、RADIAL_FILL、BORDER 等工艺共识。）
