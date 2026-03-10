@@ -8,10 +8,13 @@ __pycache__/
 dist/
 build/
 
-# 数据与产物（按需放开）
-# datasets/raw/*
-# datasets/processed/*
-# evaluations/output/
+# 数据与产物
+# 原始数据与处理产物：默认不进 git
+datasets/raw/
+datasets/processed/
+
+# 评测输出（如果后面有输出子目录可以统一放在 evaluations/output/ 下）
+e
 
 #  IDE
 .idea/

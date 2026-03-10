@@ -36,8 +36,10 @@ datasets/
 
 ## 1.2 `case_meta.json` 最小字段
 
-* `case_id`
-* `source`
+`case_id` 由目录名唯一确定（例如 `datasets/raw/CASE_000123/`），**不再要求在 `case_meta.json` 里重复写一遍**，可以视为可选字段。
+
+建议的最小字段：
+
 * `has_hem`
 * `panel_height`
 * `needle_pitch_cm`

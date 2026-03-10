@@ -31,22 +31,25 @@ def create_case(case_id: str, settings: Settings) -> dict:
     case_dir.mkdir(parents=True, exist_ok=True)
 
     case_meta = {
-        "case_id": case_id,
         "panel_height": "3.2m",
         "needle_pitch_cm": 36,
         "has_hem": True,
+        """
         "views": [
             {"view_id": "view_panorama_01", "role": "PANORAMA", "filename": "panorama_01.jpg"},
             {"view_id": "view_core_01", "role": "CORE_DETAIL", "filename": "core_01.jpg"},
             {"view_id": "view_hem_01", "role": "HEM_DETAIL", "filename": "hem_01.jpg"},
         ],
         "linked_dst_path": "",
+        """
         "notes": "Auto-created placeholder case."
     }
     write_json(case_dir / "case_meta.json", case_meta, overwrite=False)
+    """
     _try_write_placeholder_jpg(case_dir / "panorama_01.jpg")
     _try_write_placeholder_jpg(case_dir / "core_01.jpg")
     _try_write_placeholder_jpg(case_dir / "hem_01.jpg")
+    """
     return case_meta
 
 
