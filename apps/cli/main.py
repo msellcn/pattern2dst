@@ -34,22 +34,9 @@ def create_case(case_id: str, settings: Settings) -> dict:
         "panel_height": "3.2m",
         "needle_pitch_cm": 36,
         "has_hem": True,
-        """
-        "views": [
-            {"view_id": "view_panorama_01", "role": "PANORAMA", "filename": "panorama_01.jpg"},
-            {"view_id": "view_core_01", "role": "CORE_DETAIL", "filename": "core_01.jpg"},
-            {"view_id": "view_hem_01", "role": "HEM_DETAIL", "filename": "hem_01.jpg"},
-        ],
-        "linked_dst_path": "",
-        """
-        "notes": "Auto-created placeholder case."
+        "notes": "Auto-created placeholder case.",
     }
     write_json(case_dir / "case_meta.json", case_meta, overwrite=False)
-    """
-    _try_write_placeholder_jpg(case_dir / "panorama_01.jpg")
-    _try_write_placeholder_jpg(case_dir / "core_01.jpg")
-    _try_write_placeholder_jpg(case_dir / "hem_01.jpg")
-    """
     return case_meta
 
 
@@ -69,6 +56,9 @@ def main() -> int:
 
     p_bench = subparsers.add_parser("run-m0-m1-benchmark", help="Run minimal M0/M1 benchmark.")
     p_bench.add_argument("--benchmark-json", default=None)
+
+    p_m15_bench = subparsers.add_parser("run-m1-5-benchmark", help="Run M1.5 benchmark.")
+    p_m15_bench.add_argument("--benchmark-json", default="datasets/benchmark/m1_5_smoke.json")
 
     args = parser.parse_args()
     settings = Settings.from_env()
@@ -90,6 +80,12 @@ def main() -> int:
 
     if args.command == "run-m0-m1-benchmark":
         bench = settings.project_root / args.benchmark_json if args.benchmark_json else benchmark_file(settings)
+        result = run_benchmark(bench, settings)
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return 0
+
+    if args.command == "run-m1-5-benchmark":
+        bench = settings.project_root / args.benchmark_json
         result = run_benchmark(bench, settings)
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0

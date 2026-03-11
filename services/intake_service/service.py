@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+import re
 
 from libs.exceptions.errors import InvalidInputError
 from libs.ir.io import read_json
@@ -8,34 +9,32 @@ from libs.utils.paths import raw_case_dir
 
 
 REQUIRED_BASE_ROLES = {"PANORAMA", "CORE_DETAIL"}
+IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png"}
+VIEW_PATTERNS = [
+    ("PANORAMA", "view_panorama", re.compile(r"^full_(?!.*_rmbg\.).+", re.IGNORECASE)),
+    ("CORE_DETAIL", "view_core", re.compile(r"^detail_(?!.*_rmbg\.).+", re.IGNORECASE)),
+    ("HEM_DETAIL", "view_hem", re.compile(r"^hem_(?!.*_rmbg\.).+", re.IGNORECASE)),
+]
+
+
+def _matches_view_file(path: Path, prefix_pattern: re.Pattern[str]) -> bool:
+    return path.is_file() and path.suffix.lower() in IMAGE_EXTENSIONS and bool(prefix_pattern.match(path.name))
 
 
 def _auto_scan_views(case_dir: Path):
     views = []
+    files = sorted(case_dir.iterdir(), key=lambda p: p.name.lower())
 
-    # panorama
-    for i, p in enumerate(sorted(case_dir.glob("full_*.jpg")), 1):
-        views.append({
-            "view_id": f"view_panorama_{i:02d}",
-            "role": "PANORAMA",
-            "filename": p.name
-        })
-
-    # core detail
-    for i, p in enumerate(sorted(case_dir.glob("detail_*.jpg")), 1):
-        views.append({
-            "view_id": f"view_core_{i:02d}",
-            "role": "CORE_DETAIL",
-            "filename": p.name
-        })
-
-    # hem
-    for i, p in enumerate(sorted(case_dir.glob("hem_*.jpg")), 1):
-        views.append({
-            "view_id": f"view_hem_{i:02d}",
-            "role": "HEM_DETAIL",
-            "filename": p.name
-        })
+    for role, view_prefix, pattern in VIEW_PATTERNS:
+        matched = [p for p in files if _matches_view_file(p, pattern)]
+        for i, p in enumerate(matched, 1):
+            views.append(
+                {
+                    "view_id": f"{view_prefix}_{i:02d}",
+                    "role": role,
+                    "filename": p.name,
+                }
+            )
 
     return views
 
@@ -49,7 +48,6 @@ def run(case_id: str, settings) -> dict:
 
     meta = read_json(meta_path)
 
-    # 如果 metadata 没有 views，就自动扫描
     views = meta.get("views")
     if not views:
         views = _auto_scan_views(case_dir)

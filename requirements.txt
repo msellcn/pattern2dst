@@ -18,9 +18,9 @@ matplotlib>=3.7.0
 # BRIA-RMBG-2.0 背景移除依赖
 huggingface-hub>=0.20.0
 
-# PyTorch 版本（备用，兼容性问题）
+# PyTorch 版本（本地 RMBG backend 可选依赖）
 # torch>=2.0.0
 # torchvision>=0.15.0
-# kornia>=0.7.0
 # transformers>=4.30.0
+# kornia>=0.7.0
 # timm>=0.9.0

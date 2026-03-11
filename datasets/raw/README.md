@@ -1,6 +1,5 @@
 # datasets/raw
 
-
 本目录存放当前阶段的实验数据集。
 
 当前采用 **按 case 平铺 + 强命名约定** 的最小方案，优先目标是：
@@ -23,7 +22,7 @@
 
 ## 2. 目录结构
 
-
+```text
 datasets/raw/
   README.md
   CASE_000001/
@@ -38,6 +37,7 @@ datasets/raw/
     source.dst
   CASE_000002/
     ...
+```
 
 ## 3. 允许放入 CASE 目录的文件
 
@@ -46,6 +46,14 @@ datasets/raw/
 1. 原始图片
 2. RMBG 处理后的图片
 3. 参考 DST 文件
+
+不要把 processed 产物回写到 raw，例如：
+
+* `*.mask.png`
+* `*.fg.png`
+* `preprocessing_summary.json`
+* `evidence_pack.json`
+
 ---
 
 ## 4. 命名规则
@@ -60,17 +68,17 @@ full_02.jpg
 hem_01.jpg
 hem_02.jpg
 
-
 细节图：
 detail_01.jpg
 detail_02.jpg
 
-
 要求：
 * 使用小写英文
 * 使用下划线
-* 编号统一两位数：`01`、`02`、`03`
+* 编号建议统一
 * 扩展名可为 `.jpg` / `.jpeg` / `.png`
+
+当前仓库中同时存在 `full_01.jpg` 和 `full_1.jpg` 这两类历史编号。主链脚本必须兼容读取，但新样本应尽量保持单个 case 内编号风格一致。
 
 ---
 
@@ -88,6 +96,7 @@ detail_02.jpg -> detail_02_rmbg.png
 * 统一使用 `_rmbg` 后缀
 * 推荐统一使用 `.png`
 * 若含透明通道，必须使用 `.png`
+
 ---
 
 ### 4.3 参考 DST
@@ -102,9 +111,11 @@ source.dst
 * `01_source.dst`
 
 除非未来明确支持一个 case 多个参考 DST，否则统一用 `source.dst`。
+
 ---
 
 ## 5. 对应关系
+
 RMBG 图与原图通过文件主名对应。
 例如：
 full_01.jpg
@@ -115,13 +126,17 @@ full_01_rmbg.png
 * 每个 RMBG 图都能找到唯一原图
 * 原图与 RMBG 图命名一致，只差 `_rmbg`
 * 若找不到对应关系，则视为数据不规范
+
 ---
 
 ## 6. 禁止放入 CASE 根目录的文件
 
 以下文件不要直接放入 `CASE_XXXXXX/` 根目录：
+
 ### 调试 / 中间产物
 
+* `*.mask.png`
+* `*.fg.png`
 * `*_mask.png`
 * `*_vis.png`
 * `*_debug.png`
@@ -132,6 +147,7 @@ full_01_rmbg.png
 * `*_skeleton.png`
 
 ### 算法输出
+
 * `result.json`
 * `report.json`
 * `metrics.json`
@@ -139,6 +155,7 @@ full_01_rmbg.png
 * `pred.png`
 
 ### 临时乱命名文件
+
 * `最终版.jpg`
 * `这个可以用.png`
 * `处理后.png`
@@ -164,6 +181,7 @@ full_01_rmbg.png
 
 ## 8. 合法示例
 
+```text
 CASE_000003/
   full_01.jpg
   hem_01.jpg
@@ -174,9 +192,12 @@ CASE_000003/
   detail_01_rmbg.png
   detail_02_rmbg.png
   source.dst
+```
+
 ---
 
 ## 9. 当前阶段原则
+
 当前阶段优先：
 * case 自包含
 * 命名稳定

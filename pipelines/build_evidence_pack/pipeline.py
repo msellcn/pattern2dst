@@ -31,12 +31,14 @@ def build_evidence_pack(case_id: str, settings) -> dict:
     views = []
     for view in preprocessing_result["views"]:
         g = geom_map[view["view_id"]]
+
         views.append(
             {
                 "view_id": view["view_id"],
                 "role": view["role"],
                 "image_path": view["image_path"],
-                "alpha_path": view["alpha_path"],
+                "mask_path": view["mask_path"],
+                "alpha_path": view["alpha_path"],  # compatibility field
                 "fg_path": view["fg_path"],
                 "quality_scores": view["quality_scores"],
                 "geometry_meta": g["geometry_meta"],
@@ -44,7 +46,7 @@ def build_evidence_pack(case_id: str, settings) -> dict:
             }
         )
 
-    issues = []
+    issues: list[str] = []
     issues.extend(intake_result.get("issues", []))
     issues.extend(preprocessing_result.get("issues", []))
     issues.extend(geometry_result.get("issues", []))
@@ -73,19 +75,23 @@ def build_evidence_pack(case_id: str, settings) -> dict:
 
     preview_dir = previews_dir(settings, case_id)
     preview_dir.mkdir(parents=True, exist_ok=True)
-    write_json(preview_dir / "preview_manifest.json", {
-        "case_id": case_id,
-        "images": [
-            {
-                "view_id": v["view_id"],
-                "image_path": v["image_path"],
-                "alpha_path": v["alpha_path"],
-                "fg_path": v["fg_path"],
-            }
-            for v in views
-        ],
-        "version": 1,
-    })
+    write_json(
+        preview_dir / "preview_manifest.json",
+        {
+            "case_id": case_id,
+            "images": [
+                {
+                    "view_id": v["view_id"],
+                    "image_path": v["image_path"],
+                    "mask_path": v["mask_path"],
+                    "alpha_path": v["alpha_path"],
+                    "fg_path": v["fg_path"],
+                }
+                for v in views
+            ],
+            "version": 1,
+        },
+    )
 
     return {
         "case_id": case_id,
@@ -103,17 +109,21 @@ def run_benchmark(benchmark_json: Path, settings) -> dict:
         case_id = item["case_id"]
         try:
             result = build_evidence_pack(case_id, settings)
-            results.append({
-                "case_id": case_id,
-                "status": "ok",
-                "review_status": result["review_state"]["status"],
-            })
+            results.append(
+                {
+                    "case_id": case_id,
+                    "status": "ok",
+                    "review_status": result["review_state"]["status"],
+                }
+            )
         except Exception as exc:  # noqa: BLE001
-            results.append({
-                "case_id": case_id,
-                "status": "error",
-                "error": str(exc),
-            })
+            results.append(
+                {
+                    "case_id": case_id,
+                    "status": "error",
+                    "error": str(exc),
+                }
+            )
 
     return {
         "benchmark_file": str(benchmark_json),

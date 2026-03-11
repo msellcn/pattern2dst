@@ -22,6 +22,9 @@
 | `dataset_convention.md` | 数据组织与 case 约定 |
 | `roadmap_v1.md` | 开发计划 |
 | `execution_plan_m0_m1.md` | m0、m1开发计划 |
+| `task_routing.md` | 在处理任务前应该优先阅读哪些文档 |
+| `change_checklist.md` | 改动类型的联动更新要求 |
+| `m1_5_real_preprocessing_upgrade.md` | M1.5 详细开发步骤与技术设计文档 |
 
 ## 输入/输出
 

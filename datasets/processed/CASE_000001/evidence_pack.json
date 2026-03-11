@@ -9,11 +9,14 @@
       "view_id": "view_panorama_01",
       "role": "PANORAMA",
       "image_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\full_1.jpg",
-      "alpha_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\full_1.alpha.jpg",
-      "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\full_1.fg.jpg",
+      "mask_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\full_1.mask.png",
+      "alpha_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\full_1.mask.png",
+      "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\full_1.fg.png",
       "quality_scores": {
         "foreground_available": 1.0,
-        "alpha_available": 1.0
+        "mask_available": 1.0,
+        "alpha_available": 1.0,
+        "mask_coverage": 0.6276130243764172
       },
       "geometry_meta": {
         "rotation_deg": 0.0,
@@ -36,11 +39,14 @@
       "view_id": "view_core_01",
       "role": "CORE_DETAIL",
       "image_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\detail_1.jpg",
-      "alpha_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\detail_1.alpha.jpg",
-      "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\detail_1.fg.jpg",
+      "mask_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\detail_1.mask.png",
+      "alpha_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\detail_1.mask.png",
+      "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\detail_1.fg.png",
       "quality_scores": {
         "foreground_available": 1.0,
-        "alpha_available": 1.0
+        "mask_available": 1.0,
+        "alpha_available": 1.0,
+        "mask_coverage": 0.3617887259070295
       },
       "geometry_meta": {
         "rotation_deg": 0.0,
@@ -63,11 +69,14 @@
       "view_id": "view_hem_01",
       "role": "HEM_DETAIL",
       "image_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\hem_01.jpg",
-      "alpha_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_01.alpha.jpg",
-      "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_01.fg.jpg",
+      "mask_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_01.mask.png",
+      "alpha_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_01.mask.png",
+      "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_01.fg.png",
       "quality_scores": {
         "foreground_available": 1.0,
-        "alpha_available": 1.0
+        "mask_available": 1.0,
+        "alpha_available": 1.0,
+        "mask_coverage": 0.5525042481809072
       },
       "geometry_meta": {
         "rotation_deg": 0.0,
@@ -90,11 +99,14 @@
       "view_id": "view_hem_02",
       "role": "HEM_DETAIL",
       "image_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\hem_02.jpg",
-      "alpha_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_02.alpha.jpg",
-      "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_02.fg.jpg",
+      "mask_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_02.mask.png",
+      "alpha_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_02.mask.png",
+      "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_02.fg.png",
       "quality_scores": {
         "foreground_available": 1.0,
-        "alpha_available": 1.0
+        "mask_available": 1.0,
+        "alpha_available": 1.0,
+        "mask_coverage": 0.4840473920859395
       },
       "geometry_meta": {
         "rotation_deg": 0.0,
@@ -117,11 +129,14 @@
       "view_id": "view_hem_03",
       "role": "HEM_DETAIL",
       "image_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\hem_03.jpg",
-      "alpha_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_03.alpha.jpg",
-      "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_03.fg.jpg",
+      "mask_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_03.mask.png",
+      "alpha_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_03.mask.png",
+      "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_03.fg.png",
       "quality_scores": {
         "foreground_available": 1.0,
-        "alpha_available": 1.0
+        "mask_available": 1.0,
+        "alpha_available": 1.0,
+        "mask_coverage": 0.6129663200076328
       },
       "geometry_meta": {
         "rotation_deg": 0.0,
@@ -142,9 +157,86 @@
     }
   ],
   "preprocessing_summary": {
-    "backend": "stub_copy",
-    "issues": [],
-    "view_count": 5
+    "case_id": "CASE_000001",
+    "version": 1,
+    "views": [
+      {
+        "view_id": "view_panorama_01",
+        "role": "PANORAMA",
+        "filename": "full_1.jpg",
+        "source_mode": "existing_rmbg",
+        "image_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\full_1.jpg",
+        "rmbg_source_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\full_1_rmbg.png",
+        "mask_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\full_1.mask.png",
+        "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\full_1.fg.png",
+        "image_mode_in": "RGBA",
+        "image_mode_out": "RGB",
+        "mask_coverage": 0.6276130243764172,
+        "issues": []
+      },
+      {
+        "view_id": "view_core_01",
+        "role": "CORE_DETAIL",
+        "filename": "detail_1.jpg",
+        "source_mode": "existing_rmbg",
+        "image_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\detail_1.jpg",
+        "rmbg_source_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\detail_1_rmbg.png",
+        "mask_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\detail_1.mask.png",
+        "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\detail_1.fg.png",
+        "image_mode_in": "RGBA",
+        "image_mode_out": "RGB",
+        "mask_coverage": 0.3617887259070295,
+        "issues": []
+      },
+      {
+        "view_id": "view_hem_01",
+        "role": "HEM_DETAIL",
+        "filename": "hem_01.jpg",
+        "source_mode": "existing_rmbg",
+        "image_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\hem_01.jpg",
+        "rmbg_source_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\hem_01_rmbg.png",
+        "mask_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_01.mask.png",
+        "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_01.fg.png",
+        "image_mode_in": "RGBA",
+        "image_mode_out": "RGB",
+        "mask_coverage": 0.5525042481809072,
+        "issues": []
+      },
+      {
+        "view_id": "view_hem_02",
+        "role": "HEM_DETAIL",
+        "filename": "hem_02.jpg",
+        "source_mode": "existing_rmbg",
+        "image_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\hem_02.jpg",
+        "rmbg_source_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\hem_02_rmbg.png",
+        "mask_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_02.mask.png",
+        "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_02.fg.png",
+        "image_mode_in": "RGBA",
+        "image_mode_out": "RGB",
+        "mask_coverage": 0.4840473920859395,
+        "issues": []
+      },
+      {
+        "view_id": "view_hem_03",
+        "role": "HEM_DETAIL",
+        "filename": "hem_03.jpg",
+        "source_mode": "existing_rmbg",
+        "image_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\hem_03.jpg",
+        "rmbg_source_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\raw\\CASE_000001\\hem_03_rmbg.png",
+        "mask_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_03.mask.png",
+        "fg_path": "C:\\Users\\vivi\\Desktop\\Leo\\pattern2dst\\datasets\\processed\\CASE_000001\\preprocessing\\hem_03.fg.png",
+        "image_mode_in": "RGBA",
+        "image_mode_out": "RGB",
+        "mask_coverage": 0.6129663200076328,
+        "issues": []
+      }
+    ],
+    "summary": {
+      "total_views": 5,
+      "success_views": 5,
+      "failed_views": 0
+    },
+    "issues": []
   },
   "issues": [],
   "version": 1

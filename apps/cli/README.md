@@ -4,6 +4,13 @@
 
 命令行工具入口：单 case 跑链、批处理、评测、迁移等。
 
+## 当前命令
+
+- `validate-schema`
+- `run-stub-pipeline`
+- `run-m0-m1-benchmark`
+- `run-m1-5-benchmark`
+
 ## 约束
 
 - 调用 pipelines/services/libs，不重复实现业务逻辑。

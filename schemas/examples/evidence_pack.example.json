@@ -8,15 +8,51 @@
     {
       "view_id": "view_panorama_01",
       "role": "PANORAMA",
-      "image_path": "datasets/raw/CASE_000001/panorama_01.jpg",
-      "alpha_path": "datasets/processed/CASE_000001/preprocessing/panorama_01.alpha.jpg",
-      "fg_path": "datasets/processed/CASE_000001/preprocessing/panorama_01.fg.jpg",
+      "image_path": "datasets/raw/CASE_000001/full_1.jpg",
+      "mask_path": "datasets/processed/CASE_000001/preprocessing/full_1.mask.png",
+      "alpha_path": "datasets/processed/CASE_000001/preprocessing/full_1.mask.png",
+      "fg_path": "datasets/processed/CASE_000001/preprocessing/full_1.fg.png",
       "quality_scores": {
         "foreground_available": 1.0,
-        "alpha_available": 1.0
+        "mask_available": 1.0,
+        "mask_coverage": 0.62
       },
       "geometry_meta": {
-        "rotation_deg": 0.0
+        "rotation_deg": 0.0,
+        "scale_hint": 1.0,
+        "canonical_transform": {
+          "type": "identity",
+          "params": {}
+        }
+      },
+      "crop_meta": {
+        "bbox_norm": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "view_id": "view_core_01",
+      "role": "CORE_DETAIL",
+      "image_path": "datasets/raw/CASE_000001/detail_1.jpg",
+      "mask_path": "datasets/processed/CASE_000001/preprocessing/detail_1.mask.png",
+      "alpha_path": "datasets/processed/CASE_000001/preprocessing/detail_1.mask.png",
+      "fg_path": "datasets/processed/CASE_000001/preprocessing/detail_1.fg.png",
+      "quality_scores": {
+        "foreground_available": 1.0,
+        "mask_available": 1.0,
+        "mask_coverage": 0.71
+      },
+      "geometry_meta": {
+        "rotation_deg": 0.0,
+        "scale_hint": 1.0,
+        "canonical_transform": {
+          "type": "identity",
+          "params": {}
+        }
       },
       "crop_meta": {
         "bbox_norm": [
@@ -29,9 +65,44 @@
     }
   ],
   "preprocessing_summary": {
-    "backend": "stub_copy",
-    "issues": [],
-    "view_count": 1
+    "case_id": "CASE_000001",
+    "version": 1,
+    "views": [
+      {
+        "view_id": "view_panorama_01",
+        "role": "PANORAMA",
+        "filename": "full_1.jpg",
+        "source_mode": "existing_rmbg",
+        "image_path": "datasets/raw/CASE_000001/full_1.jpg",
+        "rmbg_source_path": "datasets/raw/CASE_000001/full_1_rmbg.png",
+        "mask_path": "datasets/processed/CASE_000001/preprocessing/full_1.mask.png",
+        "fg_path": "datasets/processed/CASE_000001/preprocessing/full_1.fg.png",
+        "image_mode_in": "RGBA",
+        "image_mode_out": "RGB",
+        "mask_coverage": 0.62,
+        "issues": []
+      },
+      {
+        "view_id": "view_core_01",
+        "role": "CORE_DETAIL",
+        "filename": "detail_1.jpg",
+        "source_mode": "existing_rmbg",
+        "image_path": "datasets/raw/CASE_000001/detail_1.jpg",
+        "rmbg_source_path": "datasets/raw/CASE_000001/detail_1_rmbg.png",
+        "mask_path": "datasets/processed/CASE_000001/preprocessing/detail_1.mask.png",
+        "fg_path": "datasets/processed/CASE_000001/preprocessing/detail_1.fg.png",
+        "image_mode_in": "RGBA",
+        "image_mode_out": "RGB",
+        "mask_coverage": 0.71,
+        "issues": []
+      }
+    ],
+    "summary": {
+      "total_views": 2,
+      "success_views": 2,
+      "failed_views": 0
+    },
+    "issues": []
   },
   "issues": [],
   "version": 1

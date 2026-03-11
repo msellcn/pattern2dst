@@ -4,7 +4,6 @@
   "title": "EvidencePack",
   "description": "Evidence Pack 契约",
   "type": "object",
-
   "required": [
     "case_id",
     "input_params",
@@ -13,36 +12,87 @@
     "issues",
     "version"
   ],
-
   "properties": {
-
     "case_id": {
       "type": "string"
     },
-
     "input_params": {
-      "type": "object"
+      "type": "object",
+      "required": [
+        "panel_height",
+        "needle_pitch_cm"
+      ],
+      "properties": {
+        "panel_height": {
+          "type": "string",
+          "enum": ["2.8m", "3.2m", "3.4m"]
+        },
+        "needle_pitch_cm": {
+          "type": "integer",
+          "enum": [18, 36]
+        }
+      },
+      "additionalProperties": true
     },
-
     "views": {
       "type": "array",
-      "items": { "type": "object" }
+      "items": {
+        "type": "object",
+        "required": [
+          "view_id",
+          "role",
+          "image_path",
+          "mask_path",
+          "fg_path",
+          "quality_scores",
+          "geometry_meta",
+          "crop_meta"
+        ],
+        "properties": {
+          "view_id": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string",
+            "enum": ["PANORAMA", "CORE_DETAIL", "HEM_DETAIL", "UNKNOWN"]
+          },
+          "image_path": {
+            "type": "string"
+          },
+          "mask_path": {
+            "type": "string"
+          },
+          "alpha_path": {
+            "type": "string"
+          },
+          "fg_path": {
+            "type": "string"
+          },
+          "quality_scores": {
+            "type": "object"
+          },
+          "geometry_meta": {
+            "type": "object"
+          },
+          "crop_meta": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": true
+      }
     },
-
     "preprocessing_summary": {
       "type": "object"
     },
-
     "issues": {
       "type": "array",
-      "items": { "type": "string" }
+      "items": {
+        "type": "string"
+      }
     },
-
     "version": {
       "type": "integer"
     }
-
   },
-
   "additionalProperties": true
 }
